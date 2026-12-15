@@ -1,7 +1,7 @@
 # NAME: Gemini
 # SOURCE: v2fly/domain-list-community (google-deepmind)
-# UPDATED: 2026-12-12 10:26:25 UTC
-# TOTAL: 57
+# UPDATED: 2026-12-15 14:55:17 UTC
+# TOTAL: 58
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
