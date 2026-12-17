@@ -1,7 +1,7 @@
 # NAME: AI-Other
 # SOURCE: v2fly/domain-list-community (category-ai-!cn)
-# UPDATED: 2026-12-15 14:55:17 UTC
-# TOTAL: 111
+# UPDATED: 2026-12-17 01:18:59 UTC
+# TOTAL: 112
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
@@ -100,6 +100,7 @@ DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,themeforest.net
