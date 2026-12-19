@@ -1,13 +1,14 @@
 # NAME: AI-Other
 # SOURCE: v2fly/domain-list-community (category-ai-!cn)
-# UPDATED: 2026-12-17 01:18:59 UTC
-# TOTAL: 112
+# UPDATED: 2026-12-19 22:50:27 UTC
+# TOTAL: 120
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,cici.com
@@ -65,6 +66,9 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -99,6 +103,8 @@ DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
@@ -108,6 +114,8 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
