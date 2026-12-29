@@ -37,6 +37,7 @@ RULE-SET,https://raw.githubusercontent.com/Chogori0424/surge-rules/main/rules/AI
 | 模块 | 说明 | 订阅地址 |
 | --- | --- | --- |
 | 社区广告精简 | 按实际在用 App 筛选的广告规则，详见 [modules/startup-ads](modules/startup-ads/README.md) | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/startup-ads/StartupAds-Lite.sgmodule` |
+| [百度网盘开屏去广告](modules/baidu-pan/README.md) | Surge iOS，网盘启动时短暂拦截指定广告服务，需开启脚本和 MITM | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/baidu-pan/BaiduPan-Splash.sgmodule` |
 | [莱充充电去广告](modules/laichong/README.md) | Surge iOS，处理微信小程序首页顶部广告和右侧浮窗素材 | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/laichong/Laichong.sgmodule` |
 | [Google Search Redirect](modules/google-search-redirect/GoogleSearchRedirect.sgmodule) | iOS Safari 谷歌搜索重定向，保留原有 302 规则 | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/google-search-redirect/GoogleSearchRedirect.sgmodule` |
 | [SV7 SMB](modules/sv7-smb/SV7-SMB.sgmodule) | 仅 Mac，依赖本机 53545 端口的 DNS 服务 | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/sv7-smb/SV7-SMB.sgmodule` |

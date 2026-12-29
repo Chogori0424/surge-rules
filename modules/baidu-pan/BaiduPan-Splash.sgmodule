@@ -1,0 +1,14 @@
+#!name=百度网盘开屏去广告
+#!desc=网盘启动信号后拦截指定广告 SDK 5 秒，三个反复竞价的主机延长至 15 秒。同期使用相同广告服务的其他 App 也可能受影响。
+#!system=ios
+#!version=1.2.0
+
+[Rule]
+AND,((OR,((DOMAIN,api-access.pangolin-sdk-toutiao.com),(DOMAIN,api-access.pangolin-sdk-toutiao1.com),(DOMAIN,v2mi.gdt.qq.com),(DOMAIN,mobads.baidu.com),(DOMAIN,sdk.zhangyuyidong.cn),(DOMAIN,sdktmp.hubcloud.com.cn),(DOMAIN,ad-api.adn-plus.com.cn),(DOMAIN,sdk.beizi.biz),(DOMAIN,ads-bid.leadmoad.com),(DOMAIN,adsbid.leadmoad.com),(DOMAIN,adxbid.leadmoad.com),(DOMAIN,api-v3.mentamob.com),(DOMAIN,api-nxs-v4.mentamob.com),(DOMAIN,service.yunxish.com),(DOMAIN,cpc-service-square.iggrowth.cn),(DOMAIN,cpc-service-square.yunxish.com),(DOMAIN,t.funlinkads.com),(DOMAIN,s.funlinkads.com),(DOMAIN,cpc-service-square.58iclick.com),(DOMAIN,api-access.pangolin-sdk-toutiao-b.com))),(SCRIPT,PanSplashGate)),REJECT
+
+[Script]
+PanSplashStart = type=http-request,pattern=^https:\/\/pan\.baidu\.com\/(?:xep\/getcfg\?(?:[^&#]*&)*app=netdisk(?:&|$)|buy\/ad\/conf\?(?:[^&#]*&)*type=splashMode(?:&|$)),script-path=https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/baidu-pan/pan-splash.js,argument=start,timeout=1
+PanSplashGate = type=rule,script-path=https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/baidu-pan/pan-splash.js,argument=gate,timeout=1
+
+[MITM]
+hostname = %APPEND% pan.baidu.com
