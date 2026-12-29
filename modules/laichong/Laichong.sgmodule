@@ -1,0 +1,13 @@
+#!name=莱充充电去广告
+#!desc=微信小程序首页顶部广告及右侧浮窗素材。需开启脚本和 MITM，浮窗可能延迟消失。不处理开屏、专享福利和短剧。
+#!author=Chogori
+#!system=ios
+
+[URL Rewrite]
+^https://api\.yidianlingyi\.cn/{1,2}adpp/api/universalAdQuery\?(?:[^&]*&)*(?:code=APID(?:318226419879|629420437618)&(?:[^&]*&)*appid=wxa68db1dabe823e7e|appid=wxa68db1dabe823e7e&(?:[^&]*&)*code=APID(?:318226419879|629420437618))(?:&|$) _ reject
+
+[Script]
+Laichong-Media = type=http-request,pattern=^https://(?:wximg|wxsmw)\.wxs\.qq\.com/(?:131|141)/202(?:04|10)/sns(?:cos|svp)download/(?:SH|SZ)/reserved/,script-path=https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/laichong/Laichong-Media.js
+
+[MITM]
+hostname = %APPEND% api.yidianlingyi.cn, wximg.wxs.qq.com, wxsmw.wxs.qq.com

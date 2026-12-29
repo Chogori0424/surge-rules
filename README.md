@@ -37,6 +37,7 @@ RULE-SET,https://raw.githubusercontent.com/Chogori0424/surge-rules/main/rules/AI
 | 模块 | 说明 | 订阅地址 |
 | --- | --- | --- |
 | 社区广告精简 | 按实际在用 App 筛选的广告规则，详见 [modules/startup-ads](modules/startup-ads/README.md) | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/startup-ads/StartupAds-Lite.sgmodule` |
+| [莱充充电去广告](modules/laichong/README.md) | Surge iOS，处理微信小程序首页顶部广告和右侧浮窗素材 | `https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/laichong/Laichong.sgmodule` |
 
 ## 许可
 
