@@ -3,7 +3,7 @@
 #!system=ios
 
 [URL Rewrite]
-^https?://(?:www\.)?(?:google\.cn|g\.cn)(/.*)?$ https://www.google.com$1 302
+^https?://(?:www\.)?(?:google\.cn|g\.cn)([/?].*)?$ https://www.google.com$1 302
 
 [MITM]
-hostname = %APPEND% www.google.cn, google.cn, g.cn
+hostname = %APPEND% www.google.cn, google.cn, g.cn, www.g.cn
