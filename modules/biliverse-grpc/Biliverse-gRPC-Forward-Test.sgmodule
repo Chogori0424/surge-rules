@@ -1,0 +1,7 @@
+#!name=🔬 Biliverse: gRPC Forward Test
+#!desc=Temporary v0.8.25 gRPC playback probe: forward original request after locale selection; safe logs only. Disable to restore official Global scripts.
+#!requirement=SYSTEM = 'iOS'
+
+[Script]
+Biliverse.Diagnostic.PlayViewUnite = type=http-request,pattern=^https?:\/\/(grpc|app)\.bili(bili\.com|api\.net)\/bilibili\.app\.playerunite\.v1\.Player\/PlayViewUnite$,requires-body=1,binary-body-mode=1,engine=webview,script-path=https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/biliverse-grpc/global-grpc-forward-test.bundle.js,argument="ForceHost=1&Locales=CHN,HKG,TWN&Proxies.CHN=DIRECT&Proxies.HKG=香港节点&Proxies.MAC=🇲🇴澳门&Proxies.TWN=台湾节点&Storage=PersistentStore&LogLevel=WARN",debug=true
+Biliverse.Diagnostic.PGCPlayView = type=http-request,pattern=^https?:\/\/(grpc|app)\.bili(bili\.com|api\.net)\/bilibili\.pgc\.gateway\.player\.v2\.PlayURL\/PlayView$,requires-body=1,binary-body-mode=1,engine=webview,script-path=https://raw.githubusercontent.com/Chogori0424/surge-rules/main/modules/biliverse-grpc/global-grpc-forward-test.bundle.js,argument="ForceHost=1&Locales=CHN,HKG,TWN&Proxies.CHN=DIRECT&Proxies.HKG=香港节点&Proxies.MAC=🇲🇴澳门&Proxies.TWN=台湾节点&Storage=PersistentStore&LogLevel=WARN",debug=true

@@ -1,0 +1,9 @@
+#!name=SV7 SMB
+#!desc=Mac only. Resolve the SV7 Finder hostname through the local network selector.
+#!system=mac
+
+[General]
+always-real-ip = %APPEND% sv7.home.arpa
+
+[Host]
+sv7.home.arpa = server:127.0.0.1:53545

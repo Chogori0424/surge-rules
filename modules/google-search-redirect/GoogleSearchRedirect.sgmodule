@@ -1,0 +1,9 @@
+#!name=Google Search Redirect
+#!desc=修复 iOS Safari 谷歌搜索二次确认，避免 Chrome 重定向循环
+#!system=ios
+
+[URL Rewrite]
+^https?://(?:www\.)?(?:google\.cn|g\.cn)(/.*)?$ https://www.google.com$1 302
+
+[MITM]
+hostname = %APPEND% www.google.cn, google.cn, g.cn
