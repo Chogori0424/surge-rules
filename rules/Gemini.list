@@ -1,7 +1,7 @@
 # NAME: Gemini
 # SOURCE: v2fly/domain-list-community (google-deepmind)
-# UPDATED: 2026-12-29 02:48:23 UTC
-# TOTAL: 63
+# UPDATED: 2026-12-30 01:13:39 UTC
+# TOTAL: 64
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,aicode.googleapis.com
@@ -52,6 +52,7 @@ DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
